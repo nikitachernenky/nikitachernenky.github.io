@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regina in Motion</title>
+<link rel="canonical" href="https://mykytachernenky.github.io/regina-in-motion/"><meta property="og:title" content="Regina in Motion"><meta property="og:description" content="Regina buses on a 3D map. Next arrivals, trip planner, saved stops."><meta property="og:image" content="https://mykytachernenky.github.io/regina-in-motion/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>body{font:18px/1.5 system-ui,sans-serif;margin:15vh auto;max-width:26rem;padding:0 1.25rem;color:#14212c}a{color:#0b5c8a}</style>
+<h1>This page has moved</h1>
+<p><a id="to" href="https://mykytachernenky.github.io/regina-in-motion/">Open it at its new address</a></p>
+<script>
+// Old links carry on to the same page at its new address, with whatever came after the # or ?.
+const homes = { "regina-in-motion": "https://mykytachernenky.github.io/regina-in-motion/", "saskatoon-in-motion": "https://mykytachernenky.github.io/saskatoon-in-motion/", "northdot-site": "https://northdot.ca/" };
+const [, app = "", rest = ""] = location.pathname.match(/^\/([^/]*)\/?(.*)$/) ?? [];
+const to = (Object.hasOwn(homes, app) ? homes[app] + rest : "https://northdot.ca/") + location.search + location.hash;
+document.getElementById("to").href = to;
+location.replace(to);
+</script>
+</html>
